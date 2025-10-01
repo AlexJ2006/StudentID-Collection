@@ -1,0 +1,14 @@
+/Users/alexjakeman/Desktop/Lab 2/StudentID-Collection/StudentID/bin/Debug/net8.0/StudentID
+/Users/alexjakeman/Desktop/Lab 2/StudentID-Collection/StudentID/bin/Debug/net8.0/StudentID.deps.json
+/Users/alexjakeman/Desktop/Lab 2/StudentID-Collection/StudentID/bin/Debug/net8.0/StudentID.runtimeconfig.json
+/Users/alexjakeman/Desktop/Lab 2/StudentID-Collection/StudentID/bin/Debug/net8.0/StudentID.dll
+/Users/alexjakeman/Desktop/Lab 2/StudentID-Collection/StudentID/bin/Debug/net8.0/StudentID.pdb
+/Users/alexjakeman/Desktop/Lab 2/StudentID-Collection/StudentID/obj/Debug/net8.0/StudentID.GeneratedMSBuildEditorConfig.editorconfig
+/Users/alexjakeman/Desktop/Lab 2/StudentID-Collection/StudentID/obj/Debug/net8.0/StudentID.AssemblyInfoInputs.cache
+/Users/alexjakeman/Desktop/Lab 2/StudentID-Collection/StudentID/obj/Debug/net8.0/StudentID.AssemblyInfo.cs
+/Users/alexjakeman/Desktop/Lab 2/StudentID-Collection/StudentID/obj/Debug/net8.0/StudentID.csproj.CoreCompileInputs.cache
+/Users/alexjakeman/Desktop/Lab 2/StudentID-Collection/StudentID/obj/Debug/net8.0/StudentID.dll
+/Users/alexjakeman/Desktop/Lab 2/StudentID-Collection/StudentID/obj/Debug/net8.0/refint/StudentID.dll
+/Users/alexjakeman/Desktop/Lab 2/StudentID-Collection/StudentID/obj/Debug/net8.0/StudentID.pdb
+/Users/alexjakeman/Desktop/Lab 2/StudentID-Collection/StudentID/obj/Debug/net8.0/StudentID.genruntimeconfig.cache
+/Users/alexjakeman/Desktop/Lab 2/StudentID-Collection/StudentID/obj/Debug/net8.0/ref/StudentID.dll
